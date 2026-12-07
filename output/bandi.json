@@ -1,8 +1,8 @@
 {
-  "aggiornato": "2026-11-30",
-  "totale": 13,
-  "aperti": 12,
-  "in_scadenza": 1,
+  "aggiornato": "2026-12-07",
+  "totale": 15,
+  "aperti": 3,
+  "in_scadenza": 11,
   "verificati": 10,
   "bandi": [
     {
@@ -17,7 +17,7 @@
       "link": "https://www.euipo.europa.eu/it/sme-corner/sme-fund/2026",
       "note": "Voucher 2 (Marchi): CHIUSO per esaurimento, riapertura attesa Q4 2026. Voucher 3 (Brevetti): APERTO.",
       "fonte": "VERIFICATO",
-      "status": "IN SCADENZA"
+      "status": "CHIUSO"
     },
     {
       "titolo": "Voucher Cloud e Cybersecurity 2026",
@@ -31,7 +31,7 @@
       "link": "https://www.mimit.gov.it/it/incentivi/sostegno-alla-domanda-di-servizi-di-cloud-computing-e-cyber-security",
       "note": "Sportello PMI aprira seconda meta 2026.",
       "fonte": "VERIFICATO",
-      "status": "APERTO"
+      "status": "IN SCADENZA"
     },
     {
       "titolo": "SIMEST Fondo 394 — E-commerce Internazionale",
@@ -45,7 +45,7 @@
       "link": "https://www.simest.it/per-le-imprese/finanziamenti-agevolati/finanziamenti-agevolati-internazionalizzazione/ecommerce/",
       "note": "Richiede fatturato export min. 20% media biennale.",
       "fonte": "VERIFICATO",
-      "status": "APERTO"
+      "status": "IN SCADENZA"
     },
     {
       "titolo": "SIMEST Fondo 394 — Transizione Digitale ed Ecologica",
@@ -59,7 +59,7 @@
       "link": "https://www.simest.it/per-le-imprese/finanziamenti-agevolati/finanziamenti-agevolati-internazionalizzazione/transizione-digitale-o-ecologica/",
       "note": "Include AI, cloud, Industry 4.0.",
       "fonte": "VERIFICATO",
-      "status": "APERTO"
+      "status": "IN SCADENZA"
     },
     {
       "titolo": "SIMEST Fondo 394 — Certificazioni e Consulenze",
@@ -73,7 +73,7 @@
       "link": "https://www.simest.it",
       "note": "Cumulabile con altre linee SIMEST.",
       "fonte": "VERIFICATO",
-      "status": "APERTO"
+      "status": "IN SCADENZA"
     },
     {
       "titolo": "Transizione Digitale Imprese Lombarde",
@@ -87,7 +87,7 @@
       "link": "https://www.regione.lombardia.it/wps/portal/istituzionale/HP/DettaglioAvviso/servizi-e-informazioni/imprese/imprese-manifatturiere-artigiane-e-di-servizi/transizione-digitale-imprese-lombarde/transizione-digitale-imprese-lombarde",
       "note": "",
       "fonte": "VERIFICATO",
-      "status": "APERTO"
+      "status": "IN SCADENZA"
     },
     {
       "titolo": "Servizi per l'Innovazione — Impresa Digitale",
@@ -101,7 +101,7 @@
       "link": "https://www.regione.toscana.it/-/servizi-per-l-innovazione-bando-impresa-digitale",
       "note": "Verificare disponibilita risorse e stato sportello.",
       "fonte": "VERIFICATO",
-      "status": "APERTO"
+      "status": "IN SCADENZA"
     },
     {
       "titolo": "Credito d'Imposta Formazione 4.0",
@@ -115,7 +115,7 @@
       "link": "https://www.agenziaentrate.gov.it",
       "note": "",
       "fonte": "VERIFICATO",
-      "status": "APERTO"
+      "status": "IN SCADENZA"
     },
     {
       "titolo": "Competenze & Innovazione II edizione",
@@ -157,7 +157,7 @@
       "link": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/attivita-produttive-imprese",
       "note": "Trovato automaticamente su Regione Lombardia Bandi — verificare prima dell'uso",
       "fonte": "AUTO",
-      "status": "APERTO"
+      "status": "IN SCADENZA"
     },
     {
       "titolo": "Istruzione, Formazione e Lavoro",
@@ -171,7 +171,7 @@
       "link": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/istruzione-formazione-lavoro",
       "note": "Trovato automaticamente su Regione Lombardia Bandi — verificare prima dell'uso",
       "fonte": "AUTO",
-      "status": "APERTO"
+      "status": "IN SCADENZA"
     },
     {
       "titolo": "Ricerca e Innovazione",
@@ -183,6 +183,34 @@
       "scadenza": "2026-12-31",
       "descrizione": "Ricerca e Innovazione",
       "link": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/ricerca-innovazione",
+      "note": "Trovato automaticamente su Regione Lombardia Bandi — verificare prima dell'uso",
+      "fonte": "AUTO",
+      "status": "IN SCADENZA"
+    },
+    {
+      "titolo": "Bando Voucher di Accelerazione II Edizione",
+      "ente": "Regione Lombardia Bandi",
+      "regione": "Regione Lombardia",
+      "settore": "Voucher Consulenza / Brand / UI-UX",
+      "contributo": "Vedere bando",
+      "intensita": "Vedere bando",
+      "scadenza": "2026-12-31",
+      "descrizione": "Bando Voucher di Accelerazione II Edizione",
+      "link": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/attivita-produttive-imprese/imprese-moda-design/bando-voucher-accelerazione-ii-edizione-RLP12026057143",
+      "note": "Trovato automaticamente su Regione Lombardia Bandi — verificare prima dell'uso",
+      "fonte": "AUTO",
+      "status": "IN SCADENZA"
+    },
+    {
+      "titolo": "Percorsi di Istruzione e Formazione Professionale (IeFP ) III anno - ann...",
+      "ente": "Regione Lombardia Bandi",
+      "regione": "Regione Lombardia",
+      "settore": "Formazione 4.0",
+      "contributo": "Vedere bando",
+      "intensita": "Vedere bando",
+      "scadenza": "2027-04-22",
+      "descrizione": "Percorsi di Istruzione e Formazione Professionale (IeFP ) III anno - ann...",
+      "link": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/istruzione-formazione-lavoro/formazione-professionale/percorsi-istruzione-formazione-professionale-iefp-iii-anno-anno-formativo-2026-2027-pr-fse-2021-2027-RLW12025050944",
       "note": "Trovato automaticamente su Regione Lombardia Bandi — verificare prima dell'uso",
       "fonte": "AUTO",
       "status": "APERTO"

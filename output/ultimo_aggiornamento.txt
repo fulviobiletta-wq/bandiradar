@@ -1,9 +1,19 @@
-Ultimo aggiornamento: 30/11/2026 20:03
-Bandi totali: 13
+Ultimo aggiornamento: 07/12/2026 20:38
+Bandi totali: 15
 Verificati manualmente: 10
-Trovati automaticamente: 3
-Aperti: 12
-In scadenza (<=30gg): 1
+Trovati automaticamente: 5
+Aperti: 3
+In scadenza (<=30gg): 11
 
 BANDI IN SCADENZA ENTRO 30 GIORNI:
-  - EUIPO Fondo PMI 2026 — Voucher Brevetti (scade 2026-12-04, 4gg)
+  - Voucher Cloud e Cybersecurity 2026 (scade 2026-12-31, 24gg)
+  - SIMEST Fondo 394 — E-commerce Internazionale (scade 2026-12-31, 24gg)
+  - SIMEST Fondo 394 — Transizione Digitale ed Ecologica (scade 2026-12-31, 24gg)
+  - SIMEST Fondo 394 — Certificazioni e Consulenze (scade 2026-12-31, 24gg)
+  - Transizione Digitale Imprese Lombarde (scade 2026-12-31, 24gg)
+  - Servizi per l'Innovazione — Impresa Digitale (scade 2026-12-31, 24gg)
+  - Credito d'Imposta Formazione 4.0 (scade 2026-12-31, 24gg)
+  - Attività Produttive/Imprese (scade 2026-12-31, 24gg)
+  - Istruzione, Formazione e Lavoro (scade 2026-12-31, 24gg)
+  - Ricerca e Innovazione (scade 2026-12-31, 24gg)
+  - Bando Voucher di Accelerazione II Edizione (scade 2026-12-31, 24gg)
