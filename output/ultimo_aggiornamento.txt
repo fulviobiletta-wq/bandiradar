@@ -1,19 +1,18 @@
-Ultimo aggiornamento: 07/12/2026 20:38
-Bandi totali: 15
+Ultimo aggiornamento: 15/12/2026 03:21
+Bandi totali: 14
 Verificati manualmente: 10
-Trovati automaticamente: 5
+Trovati automaticamente: 4
 Aperti: 3
-In scadenza (<=30gg): 11
+In scadenza (<=30gg): 10
 
 BANDI IN SCADENZA ENTRO 30 GIORNI:
-  - Voucher Cloud e Cybersecurity 2026 (scade 2026-12-31, 24gg)
-  - SIMEST Fondo 394 — E-commerce Internazionale (scade 2026-12-31, 24gg)
-  - SIMEST Fondo 394 — Transizione Digitale ed Ecologica (scade 2026-12-31, 24gg)
-  - SIMEST Fondo 394 — Certificazioni e Consulenze (scade 2026-12-31, 24gg)
-  - Transizione Digitale Imprese Lombarde (scade 2026-12-31, 24gg)
-  - Servizi per l'Innovazione — Impresa Digitale (scade 2026-12-31, 24gg)
-  - Credito d'Imposta Formazione 4.0 (scade 2026-12-31, 24gg)
-  - Attività Produttive/Imprese (scade 2026-12-31, 24gg)
-  - Istruzione, Formazione e Lavoro (scade 2026-12-31, 24gg)
-  - Ricerca e Innovazione (scade 2026-12-31, 24gg)
-  - Bando Voucher di Accelerazione II Edizione (scade 2026-12-31, 24gg)
+  - Voucher Cloud e Cybersecurity 2026 (scade 2026-12-31, 16gg)
+  - SIMEST Fondo 394 — E-commerce Internazionale (scade 2026-12-31, 16gg)
+  - SIMEST Fondo 394 — Transizione Digitale ed Ecologica (scade 2026-12-31, 16gg)
+  - SIMEST Fondo 394 — Certificazioni e Consulenze (scade 2026-12-31, 16gg)
+  - Transizione Digitale Imprese Lombarde (scade 2026-12-31, 16gg)
+  - Servizi per l'Innovazione — Impresa Digitale (scade 2026-12-31, 16gg)
+  - Credito d'Imposta Formazione 4.0 (scade 2026-12-31, 16gg)
+  - Attività Produttive/Imprese (scade 2026-12-31, 16gg)
+  - Istruzione, Formazione e Lavoro (scade 2026-12-31, 16gg)
+  - Ricerca e Innovazione (scade 2026-12-31, 16gg)

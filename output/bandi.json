@@ -1,8 +1,8 @@
 {
-  "aggiornato": "2026-12-07",
-  "totale": 15,
+  "aggiornato": "2026-12-15",
+  "totale": 14,
   "aperti": 3,
-  "in_scadenza": 11,
+  "in_scadenza": 10,
   "verificati": 10,
   "bandi": [
     {
@@ -183,20 +183,6 @@
       "scadenza": "2026-12-31",
       "descrizione": "Ricerca e Innovazione",
       "link": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/ricerca-innovazione",
-      "note": "Trovato automaticamente su Regione Lombardia Bandi — verificare prima dell'uso",
-      "fonte": "AUTO",
-      "status": "IN SCADENZA"
-    },
-    {
-      "titolo": "Bando Voucher di Accelerazione II Edizione",
-      "ente": "Regione Lombardia Bandi",
-      "regione": "Regione Lombardia",
-      "settore": "Voucher Consulenza / Brand / UI-UX",
-      "contributo": "Vedere bando",
-      "intensita": "Vedere bando",
-      "scadenza": "2026-12-31",
-      "descrizione": "Bando Voucher di Accelerazione II Edizione",
-      "link": "https://www.bandi.regione.lombardia.it/servizi/servizio/bandi/dettaglio/attivita-produttive-imprese/imprese-moda-design/bando-voucher-accelerazione-ii-edizione-RLP12026057143",
       "note": "Trovato automaticamente su Regione Lombardia Bandi — verificare prima dell'uso",
       "fonte": "AUTO",
       "status": "IN SCADENZA"
